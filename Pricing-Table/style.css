@@ -1,0 +1,155 @@
+.box{
+    width: 100%;
+    height: 100vh;/*full tab height*/
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 8px;
+
+}
+.head{
+    text-align: center;
+    text-decoration: underline;
+}
+.basic{
+   border:1px solid purple;
+   height: 300px;
+   width: 200px;
+   border-radius: 10px;
+   padding: 10px;
+   text-align: center;
+   
+}
+.basic ul{
+    display: inline-block;
+    text-align: left;
+    margin: 0 auto;
+    padding-left: 20px;
+}
+.basic button{
+    margin-top: 50px;
+    border-radius: 5px;
+    background-color:rgb(35, 43, 194,10);
+    color: white;
+    height: 30px;
+}
+.pro{
+    border: 1px solid purple;
+    height: 400px;
+   width: 200px;
+   border-radius: 10px;
+   padding: 10px;
+   text-align: center;
+   position: relative;
+}
+.pro ul{
+    display: inline-block;
+    text-align: left;
+    margin: 0 auto;
+    padding-left: 20px;
+}
+.pro button{
+    margin-top: 60px;
+    border-radius: 5px;
+    background-color:rgb(35, 43, 194,10);
+    color: white;
+    height: 30px;
+}
+.ribbon{
+    position: absolute;
+    top: 37px;
+    right: 13px;
+    background: orange;
+    color: white;
+    font-weight: bold;
+    padding: 3px 25px;      /* Make the ribbon wider */
+    transform: translate(30%,-30%)rotate(45deg);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    font-size: 14px;
+    z-index: 2;
+    letter-spacing: 1px;
+    clip-path: polygon(16% 0, 83% 0, 100% 100%, 0% 100%);
+}
+.premium{
+    border:1px solid purple;
+    height: 300px;
+   width: 200px;
+   border-radius: 10px;
+   padding: 10px;
+   text-align: center;
+}
+.premium ul{
+    display: inline-block;
+    text-align: left;
+    margin: 0 auto;
+    padding-left: 20px;
+}
+.premium button{
+    margin-top: 50px;
+    border-radius: 5px;
+    background-color:rgb(35, 43, 194,10);
+    color: white;
+    height: 30px;
+} 
+.basic,.pro,.premium{
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+.basic:hover,.pro:hover,.premium:hover{
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+#btn{
+    height: 50px;
+    width: 100px;
+    background-color: purple;
+    color: white;
+    border-radius: 10px;
+}
+.button_container{
+    display: flex;
+    justify-content: flex-end;
+    margin:20px 40px 0 0; /* top, right, bottom, left */;
+}
+body.dark{
+    background-color: #181818;
+    color: #0cbe06;
+}
+body.dark .box,
+body.dark .basic,
+body.dark .pro,
+body.dark .premium {
+    background-color: #232323;
+    color: #0cbe06;
+    border-color: #fff;
+}
+body.dark .ribbon {
+    background: #0cbe06;
+    color: #fff;
+}
+body.dark #btn {
+    background-color: #444;
+    color: #0cbe06;
+}
+      /* Example: Stack pricing boxes vertically on small screens */
+        @media (max-width: 768px) {
+          .box {
+            flex-direction: column;
+            align-items: stretch;
+            height: auto;
+          }
+          .basic, .pro, .premium {
+            width: 90%;
+            margin: 0 auto 20px auto;
+            height: auto;
+          }
+          .button_container {
+            justify-content: center;
+            margin: 10px 0;
+          }
+        }
+        img {
+          max-width: 100%;
+          height: auto;
+        }

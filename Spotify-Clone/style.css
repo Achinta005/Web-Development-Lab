@@ -1,0 +1,539 @@
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* === CONTAINER === */
+.container {
+  display: flex;
+  /* flex-wrap: wrap; */
+  width: 100%;
+}
+
+.left {
+  width: 20vw;
+  height: 35vw;
+  display: flex;
+  flex-direction: column;
+  background: #111;
+}
+
+.left h2 {
+  font-weight: 700;
+  padding: 1rem;
+  font-size: 1.2em;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.create {
+  height: 5vh;
+  width: 8vw;
+  margin-top: 1rem;
+  margin-left: 1rem;
+  background: #000;
+  color: #fff;
+  border-radius: 1rem;
+  border: 1px solid #ccc;
+}
+
+.right {
+  width: 80vw;
+  height: 35vw;
+}
+
+/* === NAVBAR === */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  background: #121212;
+  border-bottom: 1px solid #444;
+  gap: 0.5rem;
+}
+
+.nav-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  flex: 1;
+  min-width: 300px;
+  gap: 0.5rem;
+}
+
+.nav-left-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.spotify-logo{
+  width: 32px;
+  height: 32px;
+  fill: white;
+  cursor: pointer;
+}
+
+.icon-home {
+  width: 1.6rem;
+  height: 1.6rem;
+  fill: #fff;
+  cursor: pointer;
+}
+
+#search-box {
+  flex-grow: 1;
+  min-width: 150px;
+  max-width: 400px;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  border: none;
+  background: #1e1e1e;
+  color: white;
+}
+
+.sentence {
+  font-size: 0.9rem;
+  background: #2a2a2a;
+  padding: 0.3rem 0.8rem;
+  border-radius: 1rem;
+  color: gold;
+  white-space: nowrap;
+}
+
+#themeToggle {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 1px solid #ccc;
+  color: white;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.contact i {
+  font-size: 1.2rem;
+  color: white;
+}
+
+/* === HAMBURGER === */
+.hamburger {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 4px;
+  background: white;
+  border-radius: 2px;
+}
+
+/* === PLAYER === */
+.player {
+  height: 13.5vh;
+  width: 100%;
+  background-color: grey;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 0.5rem 0;
+}
+
+.playback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  width: fit-content;
+  margin: 0 auto;
+  border-radius: 1rem;
+  padding: 0.6rem;
+}
+
+.playback-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+}
+
+.play-button-p,.play-button-n,
+.play-button-m {
+  background: transparent;
+  border: none;
+  margin-top: 1rem;
+}
+
+.play-button-n svg {
+  fill: rgb(179, 179, 179);
+}
+.play-button-p svg{
+  fill: rgb(179, 179, 179);
+}
+
+.play-button-m {
+  background-color: #fff;
+  border-radius: 1rem;
+  height: 2rem;
+  aspect-ratio: 1/1;
+}
+
+.play-button-m svg {
+  fill: black;
+}
+
+#seekbar {
+  width: 30vw;
+  accent-color: white;
+  height: 4px;
+  border-radius: 2px;
+}
+
+.volume {
+  padding: 0 6rem 0 10rem;
+  margin-left: -25vw;
+  width: 30vw;
+}
+
+input[type=range] {
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: rgb(46, 78, 46);
+  border-radius: 3px;
+  outline: none;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  appearance: none;
+  height: 16px;
+  width: 16px;
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.light{
+  color: green;
+}
+.light input[type=range]{
+  background: green;
+}
+.light .create{
+  color: green;
+}
+.light .spotify-logo {
+  fill: green;
+}
+.light .icon-home{
+  fill: green;
+}
+.light .play-button svg{
+  fill: green;
+}
+.light .play-button-m svg{
+  fill: green;
+}
+.light #search-box::placeholder {
+  color: green;
+}
+.light .fa-github::before {
+  color: skyblue;
+}
+.light .fa-linkedin::before {
+  color: skyblue;
+}
+.light .fa-envelope::before {
+  color: skyblue;
+}
+.light #themeToggle{
+  color: green;
+  background-color: rgb(131, 198, 43);
+}
+.light #hamburgerBtn span{
+  background: skyblue;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-main {
+    flex-direction: column;
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .left {
+    width: 100%;
+    position: absolute;
+    top: 10vh;
+    left: 0;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    height: 90vh;
+    background-color: #111;
+    z-index: 10;
+  }
+
+  .left.open {
+    transform: translateX(0);
+  }
+
+  .right {
+    width: 100%;
+    height: 100%;
+  }
+
+  .sentence,
+  #search-box{
+    width: 100%;
+    text-align: center;
+  }
+
+  .volume {
+    /* width: 90vw;
+    margin: 0 auto;
+    padding: 0.5rem 0;
+    display: flex;
+    justify-content: center; */
+    display: none;
+  }
+
+  #volume,
+  #seekbar {
+    width: 100%;
+  }
+
+  .player {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    position: relative;
+    height: 15vh;
+  }
+.body{
+  height: 100%;
+}
+  .contact {
+    width: 100%;
+    justify-content: center;
+    border-top: 1px solid #333;
+    padding-top: 0.5rem;
+    gap: 0.5rem;
+  }
+  .playback{
+    height: 6vh;
+  }
+  .song-img{
+    height:20vh;
+  }
+  .song-name{
+    height: 50vh;
+  }
+  .create{
+    width: 10rem;
+    border-radius: 1.5rem;
+    background: #000;
+    border: 1px solid white;
+  }
+  #themeToggle{
+    width: 25%;
+    position: absolute;
+    right: 1rem;
+    top: 0.5rem;
+  }
+}
+
+/* ==SONG CARD STYLING== */
+.song-name{
+  padding: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  height: 100%;
+  justify-content: flex-start;
+  max-height: 500px;
+  overflow-y: auto;
+}
+.title {
+  font-size: 1.2em;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 700;
+  width: 100%;
+}
+.song{
+border: 2px solid white;
+border-radius: 1rem;
+height: 45%;
+width:15%;
+max-width: 10rem;
+text-align: center;
+cursor: pointer;
+}
+.song-wrapper {
+  animation: fadeInUp 0.5s ease forwards;
+}
+.song {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transform: scale(1);
+  cursor: pointer;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.song:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.2);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.song-img{
+height: 80%;
+width: 100%;
+border-radius: 1rem;
+}
+.song-title{
+font-size: 0.7em;
+}
+@media (max-width: 900px){
+
+.song{
+width: 30%;
+height: 100%;
+}
+.song-img{
+
+}
+.song-title{
+color:purple;
+}
+}
+
+.loop-button.active,
+.shuffle-button.active {
+  fill: green;
+  color: limegreen;
+}
+.current-song{
+  display: flex;
+  padding: 1rem;
+}
+.current-song img{
+  height: 70px;
+  width: 60px;
+  border: 1px solid white;
+  border-radius: 1rem;
+  box-shadow: 2px 2px 3px rgb(211, 207, 207);
+}
+.current-song span{
+  margin-top: 30px;
+  margin-left: 20px;
+  font-size: large;
+  font-weight: bold;
+}
+
+
+.playlist-item {
+  padding: 5px;
+  border-bottom: 1px solid #444;
+}
+.expand-btn {
+  float: right;
+  background: none;
+  color: white;
+  border: none;
+  font-size: 1.2rem;
+}
+.playlist-songs.hidden {
+  display: none;
+}
+.playlist-songs p {
+  margin: 2px 0 2px 15px;
+  font-size: 0.9rem;
+}
+
+
+.playlist-form {
+  margin: 1rem;
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+}
+.playlist-form input {
+  flex: 1;
+  padding: 0.4rem;
+  border-radius: 1rem;
+  border: 1px solid white;
+  background: #222;
+  color: white;
+}
+.playlist-form button {
+  padding: 0.4rem 1rem;
+  border-radius: 1rem;
+  background-color: #00a676;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.hidden {
+  display: none;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: red;
+  font-size: 1rem;
+  margin-left: 0.5rem;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  color: #ff5555;
+}

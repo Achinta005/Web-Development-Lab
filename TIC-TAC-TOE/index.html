@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIC TAC TOE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>TIC TAC TOE</h1></header>
+    <label id="winner"></label>    
+
+    <!-- Player stats table -->
+    <table id="scoreboard" style="margin:auto; margin-bottom:20px;">
+        <thead>
+            <tr>
+                <th>Player</th>
+                <th>Wins</th>
+                <th>Losses</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>O</td>
+                <td id="o-wins">0</td>
+                <td id="o-losses">0</td>
+            </tr>
+            <tr>
+                <td>X</td>
+                <td id="x-wins">0</td>
+                <td id="x-losses">0</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="container">
+        <div class="game">
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+        </div>
+        <br>
+        <button class="reset">RESET</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

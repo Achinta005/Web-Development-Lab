@@ -1,0 +1,65 @@
+* {
+    text-align: center; /* Center-aligns text in all elements */
+    background-color: #27fb6b; /* Sets a green background for all elements */
+}
+
+.game {
+    display: grid; /* Enables grid layout */
+    grid-template-columns: repeat(3, 1fr); /* Defines 3 equal-width columns */
+    grid-template-rows: repeat(3, 1fr);    /* Defines 3 equal-height rows */
+    width: 90vw;           /* Sets the grid width to 90% of the viewport width */
+    max-width: 500px;      /* Limits the grid width to a maximum of 500px */
+    aspect-ratio: 1/1;     /* Ensures the grid is a perfect square */
+    margin: auto;          /* Horizontally centers the grid */
+    gap: 10px;             /* Sets a 10px gap between grid items */
+}
+
+.box {
+    aspect-ratio: 1/1;         /* Makes each box a square */
+    box-sizing: border-box;    /* Includes padding and border in the box's size */
+    display: flex;             /* Uses flexbox for centering content */
+    align-items: center;       /* Vertically centers content in the box */
+    justify-content: center;   /* Horizontally centers content in the box */
+    font-size: 5vw;            /* Sets a responsive font size for X/O */
+    border-radius: 20px;       /* Rounds the corners of each box */
+    background-color: #fffeff; /* Sets a light background color for each box */
+    box-shadow: 2px 2px 6px #388E3c ; /* Adds a greenish shadow for depth */
+    transition: all 0.1s ease; /* Smooth transition for interactive effects */
+    color: red;
+}
+.box:active{
+    transform: translateY(2px); /* Moves the box down slightly when clicked */
+    box-shadow: 0 2px 0 #388E3c; /* Changes shadow to appear pressed */
+    transform: scale(0.96); /* Slightly shrinks the box when active */
+}
+.box:hover:not(:active){
+    background-color: #45a049; /* Changes background color on hover */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.3); /* Adds a larger shadow on hover */
+    transform: translateY(-1px); /* Moves the box up slightly on hover */
+}
+.reset{
+    border-radius: 5px; /* Rounds the corners of the reset button */
+    background-color: #fffeff; /* Sets a light background for the reset button */
+    box-shadow: 1px 1px 4px; /* Adds a subtle shadow to the reset button */
+}
+.reset:active{
+    transform: translateY(2px); /* Moves the reset button down when clicked */
+    box-shadow: 0 2px 0 #388E3c; /* Changes shadow to appear pressed */
+    transform: scale(0.96); /* Slightly shrinks the reset button when active */
+}
+h1{
+    text-decoration: underline; /* Underlines the main heading */
+}
+#winner{
+    display: block; /* Makes the label a block element */
+    width: 100%; /* Full width of its container */
+    max-width: 300px; /* Maximum width for readability */
+    margin: 20px auto; /* Centers the label with vertical spacing */
+    padding: 10px; /* Adds space inside the label */
+    background-color: #f1f1ff; /* Light background for contrast */
+    border: 2px solid #333; /* Dark border for emphasis */
+    border-radius: 3px; /* Slightly rounded corners */
+    font-size: 1.2rem; /* Larger font for visibility */
+    text-align: center; /* Center the text inside the label */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2); /* Subtle shadow for depth */
+}
